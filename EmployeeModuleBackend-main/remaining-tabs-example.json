@@ -1,0 +1,247 @@
+{
+  "addressInfo": {
+    "permanentAddressSameAsCurrent": true,
+    "currentAddress": {
+      "name": "Priya Sharma",
+      "addressLine1": "Flat 302, Green Valley Apartments",
+      "addressLine2": "Banjara Hills",
+      "addressLine3": "Road No. 12",
+      "pin": "500034",
+      "cityId": 101,
+      "stateId": 36,
+      "countryId": 1,
+      "districtId": 509,
+      "phoneNumber": "9876543210"
+    },
+    "permanentAddress": {
+      "name": "Priya Sharma",
+      "addressLine1": "Flat 302, Green Valley Apartments",
+      "addressLine2": "Banjara Hills",
+      "addressLine3": "Road No. 12",
+      "pin": "500034",
+      "cityId": 101,
+      "stateId": 36,
+      "countryId": 1,
+      "districtId": 509,
+      "phoneNumber": "9876543210"
+    }
+  },
+  "familyInfo": {
+    "familyMembers": [
+      {
+        "firstName": "Rajesh",
+        "lastName": "Sharma",
+        "isLate": false,
+        "occupation": "Business Owner",
+        "genderId": 1,
+        "bloodGroupId": 1,
+        "email": "rajesh.sharma@gmail.com",
+        "nationality": "Indian",
+        "phoneNumber": "9876500011",
+        "relationId": 2,
+        "dateOfBirth": "1970-03-20T10:15:12.022Z",
+        "isDependent": false,
+        "isSriChaitanyaEmp": false,
+        "parentEmpId": 0
+      },
+      {
+        "firstName": "Sunita",
+        "lastName": "Sharma",
+        "isLate": false,
+        "occupation": "Homemaker",
+        "genderId": 2,
+        "bloodGroupId": 2,
+        "email": "sunita.sharma@gmail.com",
+        "nationality": "Indian",
+        "phoneNumber": "9876500022",
+        "relationId": 3,
+        "dateOfBirth": "1972-07-15T10:15:12.022Z",
+        "isDependent": false,
+        "isSriChaitanyaEmp": false,
+        "parentEmpId": 0
+      },
+      {
+        "firstName": "Rohit",
+        "lastName": "Sharma",
+        "isLate": false,
+        "occupation": "Student",
+        "genderId": 1,
+        "bloodGroupId": 1,
+        "email": "rohit.sharma@gmail.com",
+        "nationality": "Indian",
+        "phoneNumber": "9876500033",
+        "relationId": 4,
+        "dateOfBirth": "2005-11-10T10:15:12.022Z",
+        "isDependent": true,
+        "isSriChaitanyaEmp": false,
+        "parentEmpId": 0
+      }
+    ],
+    "familyGroupPhotoPath": "https://example.com/images/priya_family.jpg"
+  },
+  "previousEmployerInfo": {
+    "previousEmployers": [
+      {
+        "companyName": "Tech Solutions Pvt Ltd",
+        "designation": "Senior Software Engineer",
+        "fromDate": "2019-03-01T10:15:12.022Z",
+        "toDate": "2023-05-30T10:15:12.022Z",
+        "leavingReason": "Career Growth",
+        "companyAddressLine1": "Plot No. 45, Cyber Towers",
+        "companyAddressLine2": "Hitech City, Madhapur",
+        "natureOfDuties": "Full stack development, team lead, code reviews",
+        "grossSalaryPerMonth": 65000,
+        "ctc": 780000,
+        "preChaitanyaId": 0
+      },
+      {
+        "companyName": "Global IT Services",
+        "designation": "Software Developer",
+        "fromDate": "2017-06-15T10:15:12.022Z",
+        "toDate": "2019-02-28T10:15:12.022Z",
+        "leavingReason": "Better Package",
+        "companyAddressLine1": "Sector 18, IT Park",
+        "companyAddressLine2": "Gurgaon, Haryana",
+        "natureOfDuties": "Web application development, database design",
+        "grossSalaryPerMonth": 42000,
+        "ctc": 504000,
+        "preChaitanyaId": 0
+      }
+    ]
+  },
+  "qualification": {
+    "qualifications": [
+      {
+        "qualificationId": 1,
+        "qualificationDegreeId": 11,
+        "specialization": "B.Tech - Computer Science",
+        "university": "JNTU",
+        "institute": "Vasavi College of Engineering",
+        "passedOutYear": 2017,
+        "certificateFile": "https://example.com/docs/priya_btech.pdf",
+        "isHighest": false
+      },
+      {
+        "qualificationId": 2,
+        "qualificationDegreeId": 12,
+        "specialization": "Intermediate (MPC)",
+        "university": "Board of Intermediate Education",
+        "institute": "Narayana Junior College",
+        "passedOutYear": 2013,
+        "certificateFile": "https://example.com/docs/priya_inter.pdf",
+        "isHighest": true
+      },
+      {
+        "qualificationId": 3,
+        "qualificationDegreeId": 13,
+        "specialization": "M.Tech - Software Engineering",
+        "university": "JNTU",
+        "institute": "Vasavi College of Engineering",
+        "passedOutYear": 2019,
+        "certificateFile": "https://example.com/docs/priya_mtech.pdf",
+        "isHighest": false
+      }
+    ]
+  },
+  "documents": {
+    "documents": [
+      {
+        "docTypeId": 1,
+        "docPath": "https://example.com/docs/10th_mark_priya.pdf",
+        "sscNo": 7654321,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 2,
+        "docPath": "https://example.com/docs/inter_priya.pdf",
+        "sscNo": 7654321,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 3,
+        "docPath": "https://example.com/docs/degree_priya.pdf",
+        "sscNo": 7654321,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 4,
+        "docPath": "https://example.com/docs/pg_priya.pdf",
+        "sscNo": 7654321,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 11,
+        "docPath": "https://example.com/docs/personal_priya.pdf",
+        "sscNo": 0,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 16,
+        "docPath": "https://example.com/docs/resume_priya.pdf",
+        "sscNo": 0,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 22,
+        "docPath": "https://example.com/docs/priya_aadhar.pdf",
+        "sscNo": 7654321,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 24,
+        "docPath": "https://example.com/docs/priya_photo.jpg",
+        "sscNo": 0,
+        "isVerified": true
+      },
+      {
+        "docTypeId": 29,
+        "docPath": "https://example.com/docs/salary_change_priya.pdf",
+        "sscNo": 0,
+        "isVerified": true
+      }
+    ]
+  },
+  "categoryInfo": {
+    "employeeTypeId": 1,
+    "subjectId": 12,
+    "departmentId": 1,
+    "designationId": 1,
+    "empTypeName": "Teaching Staff",
+    "subjectName": "Mathematics",
+    "departmentName": "Science",
+    "designationName": "Assistant Professor",
+    "agreedPeriodsPerWeek": 25
+  },
+  "bankInfo": {
+    "paymentTypeId": 2,
+    "bankId": 1,
+    "bankBranchId": 1,
+    "salaryLessThan40000": false,
+    "personalAccount": {
+      "bankName": "ICICI Bank",
+      "accountNo": "334455667788",
+      "accountHolderName": "Priya Sharma",
+      "ifscCode": "ICIC0005678"
+    },
+    "salaryAccount": {
+      "bankId": 1,
+      "ifscCode": "ICIC0005678",
+      "accountNo": "112233445566",
+      "accountHolderName": "Priya Sharma"
+    }
+  },
+  "agreementInfo": {
+    "agreementOrgId": 2,
+    "agreementType": "Service Agreement",
+    "providedCheque": true,
+    "isCheckSubmit": 1,
+    "chequeDetails": [
+      {
+        "chequeNo": 556677,
+        "chequeBankName": "ICICI Bank",
+        "chequeBankIfscCode": "ICIC0005678"
+      }
+    ]
+  }
+}
+
